@@ -33,6 +33,13 @@ Single-employee profile lookup powered by a searchable `Employee_ID` slicer, dis
 
 ---
 
+## 📂 Dataset & Data Source
+
+* **Original Raw Dataset:** Sourced from [Kaggle — Messy Employee Dataset](https://www.kaggle.com/datasets/desolution01/messy-employee-dataset).
+* **Cleaned Dataset:** Included in this repository under `data/Cleaned_Employee_Data.xlsx` after standardizing date formats, handling missing/duplicate entries, and structuring categorical fields in Excel & Power Query.
+
+---
+
 ## 🚀 How to View & Use
 
 1. Download `HR_Analytics_Dashboard.pbix` from this repository.
